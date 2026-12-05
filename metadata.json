@@ -1,0 +1,6 @@
+{
+  "name": "Кочкор Бизнес Ассоциация",
+  "description": "Официальный деловой портал Кочкор Бизнес Ассоциации — объединение предпринимателей, инвесторов и экспортных кластеров Кочкорского района.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
